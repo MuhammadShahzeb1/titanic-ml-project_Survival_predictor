@@ -1,0 +1,20 @@
+New-Item .gitignore -ItemType File
+```
+
+Open `.gitignore` in VS Code and paste this inside:
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+
+# Data (optional - kaggle datasets are large)
+data/
+
+# VS Code
+.vscode/
